@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pocke</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main>
+
+        <section class="hero">
+
+            <div class="logo">
+                <h1>POKÉMON</h1>
+            </div>
+
+            <div class="search-section">
+
+                <h2>Search your favorite Pokémon</h2>
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="pokemon-input"
+                        placeholder="Masukkan nama Pokémon"
+                    >
+
+                    <button id="search-button">
+                        SEARCH
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Tampilan awal -->
+            <div id="welcome">
+
+                <img
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png"
+                    alt="Pikachu"
+                >
+
+                <p>Search a Pokémon to see its information!</p>
+
+            </div>
+
+            <!-- Hasil Pokémon -->
+            <div id="pokemon-container"></div>
+
+        </section>
+
+    </main>
+    
+    <script src="index.js"></script>
+</body>
+</html>
